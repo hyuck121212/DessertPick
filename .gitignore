@@ -1,0 +1,20 @@
+node_modules/
+.next/
+dist/
+npm-debug.log
+
+# Local reference and machine-specific artifacts
+/reference/
+/local-private/
+/.venv/
+/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.env
+**/.env.*
+!**/.env.example
+/data/raw/
+/data/cache/
+/ml/runs/
+/playwright-report/
+/test-results/
