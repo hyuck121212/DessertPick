@@ -55,7 +55,7 @@ npm run build
 npm start
 ```
 
-`http://localhost:3000`을 열고 **샘플 체험**을 누르면 사진이 없어도 전체 흐름을 볼 수 있습니다. 설치부터 실행까지 한 번에 하려면 아래 스크립트를 쓰세요.
+`http://localhost:3000`을 열고 **샘플로 체험**을 누르면 사진이 없어도 전체 흐름을 볼 수 있습니다. 설치부터 실행까지 한 번에 하려면 아래 스크립트를 쓰세요.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/setup.ps1

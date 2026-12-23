@@ -40,7 +40,7 @@
 | 잘못된 파일, 모델 다운로드 실패, 오프라인 | PASS | E2E |
 | 영양 값은 공공데이터에 있는 제품만 | PASS | E2E |
 | 알레르기 요청 때 추천 중단 | PASS | E2E |
-| 린트, 타입, 단위 테스트 105개, E2E 17개 | PASS | `npm run lint`, `typecheck`, `test`, `test:e2e` |
+| 린트, 타입, 단위 테스트 105개, E2E 17개 | PASS | `npm run lint`, `typecheck`, `test`, `test:e2e`. GitHub에서 새로 받은 복제본에서 E2E를 3회 반복해 51번 모두 통과 |
 | 의존성 취약점 | PASS | `npm audit` 0건 |
 | 정적 배포본(하위 경로, 서버 없음)에서 실제 인식 | PASS | `scripts/check-static.mjs` |
 | GPT 선택 기능 | 부분 | 가짜 응답으로 API 테스트만 통과. 실제 키로 호출하지 않음 |
@@ -53,7 +53,7 @@
 | 항목 | 결과 | 근거 |
 | --- | --- | --- |
 | 새 폴더에서 설치·빌드·실행 | PASS | 복제본에서 `scripts/setup.ps1` 실행 후 샘플 인식, 테스트 105개 통과 |
-| macOS·Linux 스크립트 | NOT RUN | 문법만 확인. 실제 실행은 하지 않음 |
-| GitHub Actions | NOT RUN | 저장소에 올린 뒤 처음 실행됨 |
+| macOS·Linux | 부분 | Linux는 GitHub Actions에서 설치·빌드·테스트 통과. `setup.sh` 실행과 macOS는 확인하지 않음 |
+| GitHub Actions (Ubuntu) | PASS | 린트, 타입, 단위 테스트, 빌드, E2E 모두 성공 |
 | 비밀 정보, 원본 사진, 팀 참고 자료 제외 | PASS | 커밋할 파일과 전체 이력 검사 |
 | 새 시연 영상 | NOT RUN | 화면 캡처만 만듦. 원본 영상은 공개 권한을 확인하지 못해 제외 |
