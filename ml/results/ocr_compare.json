@@ -1,0 +1,777 @@
+{
+ "설명": "같은 메뉴 정리 코드로 채점. 선택에는 dev/val만 사용했고 test는 한 번만 실행",
+ "selection": {
+  "Tesseract 5 (kor+eng)": {
+   "real_dev": {
+    "set": "real",
+    "split": "dev",
+    "n": 5,
+    "gold": 41,
+    "pred": 23,
+    "detect_recall": 0.366,
+    "name_precision": 0.478,
+    "name_recall": 0.268,
+    "name_f1": 0.344,
+    "price_exact": 0.341,
+    "item_f1": 0.313,
+    "matched_name_cer": 0.063,
+    "by_level": {}
+   },
+   "synth_val": {
+    "set": "synth",
+    "split": "val",
+    "n": 24,
+    "gold": 318,
+    "pred": 192,
+    "detect_recall": 0.447,
+    "name_precision": 0.396,
+    "name_recall": 0.239,
+    "name_f1": 0.298,
+    "price_exact": 0.412,
+    "item_f1": 0.278,
+    "matched_name_cer": 0.096,
+    "by_level": {
+     "easy": {
+      "gold": 126,
+      "pred": 109,
+      "detect_recall": 0.667,
+      "name_precision": 0.44,
+      "name_recall": 0.381,
+      "name_f1": 0.409,
+      "price_exact": 0.643,
+      "item_f1": 0.4,
+      "matched_name_cer": 0.09
+     },
+     "mid": {
+      "gold": 78,
+      "pred": 54,
+      "detect_recall": 0.474,
+      "name_precision": 0.259,
+      "name_recall": 0.179,
+      "name_f1": 0.212,
+      "price_exact": 0.449,
+      "item_f1": 0.212,
+      "matched_name_cer": 0.12
+     },
+     "rotated": {
+      "gold": 8,
+      "pred": 0,
+      "detect_recall": 0,
+      "name_precision": 0,
+      "name_recall": 0,
+      "name_f1": 0,
+      "price_exact": 0,
+      "item_f1": 0,
+      "matched_name_cer": 0
+     },
+     "hard": {
+      "gold": 106,
+      "pred": 29,
+      "detect_recall": 0.198,
+      "name_precision": 0.483,
+      "name_recall": 0.132,
+      "name_f1": 0.207,
+      "price_exact": 0.142,
+      "item_f1": 0.148,
+      "matched_name_cer": 0.074
+     }
+    }
+   }
+  },
+  "EasyOCR (ko+en)": {
+   "real_dev": {
+    "set": "real",
+    "split": "dev",
+    "n": 5,
+    "gold": 41,
+    "pred": 38,
+    "detect_recall": 0.585,
+    "name_precision": 0.395,
+    "name_recall": 0.366,
+    "name_f1": 0.38,
+    "price_exact": 0.537,
+    "item_f1": 0.329,
+    "matched_name_cer": 0.129,
+    "by_level": {}
+   },
+   "synth_val": {
+    "set": "synth",
+    "split": "val",
+    "n": 24,
+    "gold": 318,
+    "pred": 153,
+    "detect_recall": 0.333,
+    "name_precision": 0.157,
+    "name_recall": 0.075,
+    "name_f1": 0.102,
+    "price_exact": 0.261,
+    "item_f1": 0.076,
+    "matched_name_cer": 0.177,
+    "by_level": {
+     "easy": {
+      "gold": 126,
+      "pred": 61,
+      "detect_recall": 0.357,
+      "name_precision": 0.164,
+      "name_recall": 0.079,
+      "name_f1": 0.107,
+      "price_exact": 0.333,
+      "item_f1": 0.096,
+      "matched_name_cer": 0.175
+     },
+     "mid": {
+      "gold": 78,
+      "pred": 56,
+      "detect_recall": 0.487,
+      "name_precision": 0.107,
+      "name_recall": 0.077,
+      "name_f1": 0.09,
+      "price_exact": 0.397,
+      "item_f1": 0.075,
+      "matched_name_cer": 0.189
+     },
+     "rotated": {
+      "gold": 8,
+      "pred": 0,
+      "detect_recall": 0,
+      "name_precision": 0,
+      "name_recall": 0,
+      "name_f1": 0,
+      "price_exact": 0,
+      "item_f1": 0,
+      "matched_name_cer": 0
+     },
+     "hard": {
+      "gold": 106,
+      "pred": 36,
+      "detect_recall": 0.217,
+      "name_precision": 0.222,
+      "name_recall": 0.075,
+      "name_f1": 0.113,
+      "price_exact": 0.094,
+      "item_f1": 0.056,
+      "matched_name_cer": 0.16
+     }
+    }
+   }
+  },
+  "PP-OCRv5 원본": {
+   "real_dev": {
+    "set": "real",
+    "split": "dev",
+    "n": 5,
+    "gold": 41,
+    "pred": 43,
+    "detect_recall": 0.854,
+    "name_precision": 0.651,
+    "name_recall": 0.683,
+    "name_f1": 0.667,
+    "price_exact": 0.854,
+    "item_f1": 0.667,
+    "matched_name_cer": 0.056,
+    "by_level": {}
+   },
+   "synth_val": {
+    "set": "synth",
+    "split": "val",
+    "n": 24,
+    "gold": 318,
+    "pred": 279,
+    "detect_recall": 0.855,
+    "name_precision": 0.789,
+    "name_recall": 0.692,
+    "name_f1": 0.737,
+    "price_exact": 0.792,
+    "item_f1": 0.683,
+    "matched_name_cer": 0.031,
+    "by_level": {
+     "easy": {
+      "gold": 126,
+      "pred": 115,
+      "detect_recall": 0.897,
+      "name_precision": 0.922,
+      "name_recall": 0.841,
+      "name_f1": 0.88,
+      "price_exact": 0.825,
+      "item_f1": 0.813,
+      "matched_name_cer": 0.008
+     },
+     "mid": {
+      "gold": 78,
+      "pred": 75,
+      "detect_recall": 0.962,
+      "name_precision": 0.76,
+      "name_recall": 0.731,
+      "name_f1": 0.745,
+      "price_exact": 0.859,
+      "item_f1": 0.667,
+      "matched_name_cer": 0.033
+     },
+     "rotated": {
+      "gold": 8,
+      "pred": 8,
+      "detect_recall": 0.875,
+      "name_precision": 0.375,
+      "name_recall": 0.375,
+      "name_f1": 0.375,
+      "price_exact": 0.875,
+      "item_f1": 0.375,
+      "matched_name_cer": 0.093
+     },
+     "hard": {
+      "gold": 106,
+      "pred": 81,
+      "detect_recall": 0.726,
+      "name_precision": 0.667,
+      "name_recall": 0.509,
+      "name_f1": 0.578,
+      "price_exact": 0.698,
+      "item_f1": 0.556,
+      "matched_name_cer": 0.056
+     }
+    }
+   }
+  },
+  "DessertPick (PP-OCRv5 + 학습한 인식기)": {
+   "real_dev": {
+    "set": "real",
+    "split": "dev",
+    "n": 5,
+    "gold": 41,
+    "pred": 42,
+    "detect_recall": 0.878,
+    "name_precision": 0.667,
+    "name_recall": 0.683,
+    "name_f1": 0.675,
+    "price_exact": 0.878,
+    "item_f1": 0.675,
+    "matched_name_cer": 0.062,
+    "by_level": {}
+   },
+   "synth_val": {
+    "set": "synth",
+    "split": "val",
+    "n": 24,
+    "gold": 318,
+    "pred": 284,
+    "detect_recall": 0.884,
+    "name_precision": 0.908,
+    "name_recall": 0.811,
+    "name_f1": 0.857,
+    "price_exact": 0.858,
+    "item_f1": 0.834,
+    "matched_name_cer": 0.012,
+    "by_level": {
+     "easy": {
+      "gold": 126,
+      "pred": 119,
+      "detect_recall": 0.921,
+      "name_precision": 0.958,
+      "name_recall": 0.905,
+      "name_f1": 0.931,
+      "price_exact": 0.881,
+      "item_f1": 0.89,
+      "matched_name_cer": 0.002
+     },
+     "mid": {
+      "gold": 78,
+      "pred": 78,
+      "detect_recall": 1,
+      "name_precision": 0.91,
+      "name_recall": 0.91,
+      "name_f1": 0.91,
+      "price_exact": 0.987,
+      "item_f1": 0.897,
+      "matched_name_cer": 0.013
+     },
+     "rotated": {
+      "gold": 8,
+      "pred": 8,
+      "detect_recall": 1,
+      "name_precision": 0.625,
+      "name_recall": 0.625,
+      "name_f1": 0.625,
+      "price_exact": 1,
+      "item_f1": 0.625,
+      "matched_name_cer": 0.05
+     },
+     "hard": {
+      "gold": 106,
+      "pred": 79,
+      "detect_recall": 0.745,
+      "name_precision": 0.861,
+      "name_recall": 0.642,
+      "name_f1": 0.735,
+      "price_exact": 0.726,
+      "item_f1": 0.724,
+      "matched_name_cer": 0.023
+     }
+    }
+   }
+  },
+  "PP-OCRv6 tiny 검출기 + 학습한 인식기": {
+   "real_dev": {
+    "set": "real",
+    "split": "dev",
+    "n": 5,
+    "gold": 41,
+    "pred": 45,
+    "detect_recall": 0.878,
+    "name_precision": 0.622,
+    "name_recall": 0.683,
+    "name_f1": 0.651,
+    "price_exact": 0.854,
+    "item_f1": 0.628,
+    "matched_name_cer": 0.068,
+    "by_level": {}
+   },
+   "synth_val": {
+    "set": "synth",
+    "split": "val",
+    "n": 24,
+    "gold": 318,
+    "pred": 286,
+    "detect_recall": 0.877,
+    "name_precision": 0.909,
+    "name_recall": 0.818,
+    "name_f1": 0.861,
+    "price_exact": 0.852,
+    "item_f1": 0.834,
+    "matched_name_cer": 0.011,
+    "by_level": {
+     "easy": {
+      "gold": 126,
+      "pred": 119,
+      "detect_recall": 0.921,
+      "name_precision": 0.941,
+      "name_recall": 0.889,
+      "name_f1": 0.914,
+      "price_exact": 0.881,
+      "item_f1": 0.873,
+      "matched_name_cer": 0.007
+     },
+     "mid": {
+      "gold": 78,
+      "pred": 78,
+      "detect_recall": 1,
+      "name_precision": 0.949,
+      "name_recall": 0.949,
+      "name_f1": 0.949,
+      "price_exact": 0.987,
+      "item_f1": 0.936,
+      "matched_name_cer": 0.008
+     },
+     "rotated": {
+      "gold": 8,
+      "pred": 8,
+      "detect_recall": 1,
+      "name_precision": 0.875,
+      "name_recall": 0.875,
+      "name_f1": 0.875,
+      "price_exact": 1,
+      "item_f1": 0.875,
+      "matched_name_cer": 0.017
+     },
+     "hard": {
+      "gold": 106,
+      "pred": 81,
+      "detect_recall": 0.726,
+      "name_precision": 0.827,
+      "name_recall": 0.632,
+      "name_f1": 0.717,
+      "price_exact": 0.708,
+      "item_f1": 0.695,
+      "matched_name_cer": 0.02
+     }
+    }
+   }
+  },
+  "PP-OCRv6 small 검출기 + 학습한 인식기": {
+   "real_dev": {
+    "set": "real",
+    "split": "dev",
+    "n": 5,
+    "gold": 41,
+    "pred": 45,
+    "detect_recall": 0.927,
+    "name_precision": 0.644,
+    "name_recall": 0.707,
+    "name_f1": 0.674,
+    "price_exact": 0.927,
+    "item_f1": 0.674,
+    "matched_name_cer": 0.072,
+    "by_level": {}
+   },
+   "synth_val": {
+    "set": "synth",
+    "split": "val",
+    "n": 24,
+    "gold": 318,
+    "pred": 287,
+    "detect_recall": 0.871,
+    "name_precision": 0.885,
+    "name_recall": 0.799,
+    "name_f1": 0.84,
+    "price_exact": 0.849,
+    "item_f1": 0.82,
+    "matched_name_cer": 0.014,
+    "by_level": {
+     "easy": {
+      "gold": 126,
+      "pred": 120,
+      "detect_recall": 0.921,
+      "name_precision": 0.925,
+      "name_recall": 0.881,
+      "name_f1": 0.902,
+      "price_exact": 0.905,
+      "item_f1": 0.886,
+      "matched_name_cer": 0.008
+     },
+     "mid": {
+      "gold": 78,
+      "pred": 76,
+      "detect_recall": 0.923,
+      "name_precision": 0.895,
+      "name_recall": 0.872,
+      "name_f1": 0.883,
+      "price_exact": 0.91,
+      "item_f1": 0.87,
+      "matched_name_cer": 0.009
+     },
+     "rotated": {
+      "gold": 8,
+      "pred": 8,
+      "detect_recall": 1,
+      "name_precision": 0.875,
+      "name_recall": 0.875,
+      "name_f1": 0.875,
+      "price_exact": 1,
+      "item_f1": 0.875,
+      "matched_name_cer": 0.017
+     },
+     "hard": {
+      "gold": 106,
+      "pred": 83,
+      "detect_recall": 0.764,
+      "name_precision": 0.819,
+      "name_recall": 0.642,
+      "name_f1": 0.72,
+      "price_exact": 0.726,
+      "item_f1": 0.688,
+      "matched_name_cer": 0.029
+     }
+    }
+   }
+  }
+ },
+ "test": {
+  "Tesseract 5 (kor+eng)": {
+   "real_test": {
+    "set": "real",
+    "split": "test",
+    "n": 5,
+    "gold": 67,
+    "pred": 14,
+    "detect_recall": 0.075,
+    "name_precision": 0.143,
+    "name_recall": 0.03,
+    "name_f1": 0.049,
+    "price_exact": 0,
+    "item_f1": 0,
+    "matched_name_cer": 0.136,
+    "by_level": {}
+   },
+   "synth_test": {
+    "set": "synth",
+    "split": "test",
+    "n": 36,
+    "gold": 592,
+    "pred": 385,
+    "detect_recall": 0.514,
+    "name_precision": 0.584,
+    "name_recall": 0.38,
+    "name_f1": 0.461,
+    "price_exact": 0.461,
+    "item_f1": 0.418,
+    "matched_name_cer": 0.059,
+    "by_level": {
+     "easy": {
+      "gold": 174,
+      "pred": 124,
+      "detect_recall": 0.563,
+      "name_precision": 0.613,
+      "name_recall": 0.437,
+      "name_f1": 0.51,
+      "price_exact": 0.529,
+      "item_f1": 0.483,
+      "matched_name_cer": 0.046
+     },
+     "mid": {
+      "gold": 186,
+      "pred": 154,
+      "detect_recall": 0.64,
+      "name_precision": 0.526,
+      "name_recall": 0.435,
+      "name_f1": 0.476,
+      "price_exact": 0.554,
+      "item_f1": 0.418,
+      "matched_name_cer": 0.071
+     },
+     "rotated": {
+      "gold": 14,
+      "pred": 0,
+      "detect_recall": 0,
+      "name_precision": 0,
+      "name_recall": 0,
+      "name_f1": 0,
+      "price_exact": 0,
+      "item_f1": 0,
+      "matched_name_cer": 0
+     },
+     "hard": {
+      "gold": 218,
+      "pred": 107,
+      "detect_recall": 0.399,
+      "name_precision": 0.636,
+      "name_recall": 0.312,
+      "name_f1": 0.418,
+      "price_exact": 0.358,
+      "item_f1": 0.375,
+      "matched_name_cer": 0.058
+     }
+    }
+   }
+  },
+  "EasyOCR (ko+en)": {
+   "real_test": {
+    "set": "real",
+    "split": "test",
+    "n": 5,
+    "gold": 67,
+    "pred": 31,
+    "detect_recall": 0.373,
+    "name_precision": 0.484,
+    "name_recall": 0.224,
+    "name_f1": 0.306,
+    "price_exact": 0.149,
+    "item_f1": 0.122,
+    "matched_name_cer": 0.11,
+    "by_level": {}
+   },
+   "synth_test": {
+    "set": "synth",
+    "split": "test",
+    "n": 36,
+    "gold": 592,
+    "pred": 447,
+    "detect_recall": 0.649,
+    "name_precision": 0.242,
+    "name_recall": 0.182,
+    "name_f1": 0.208,
+    "price_exact": 0.591,
+    "item_f1": 0.189,
+    "matched_name_cer": 0.154,
+    "by_level": {
+     "easy": {
+      "gold": 174,
+      "pred": 138,
+      "detect_recall": 0.69,
+      "name_precision": 0.283,
+      "name_recall": 0.224,
+      "name_f1": 0.25,
+      "price_exact": 0.678,
+      "item_f1": 0.237,
+      "matched_name_cer": 0.135
+     },
+     "mid": {
+      "gold": 186,
+      "pred": 150,
+      "detect_recall": 0.688,
+      "name_precision": 0.213,
+      "name_recall": 0.172,
+      "name_f1": 0.19,
+      "price_exact": 0.64,
+      "item_f1": 0.185,
+      "matched_name_cer": 0.179
+     },
+     "rotated": {
+      "gold": 14,
+      "pred": 0,
+      "detect_recall": 0,
+      "name_precision": 0,
+      "name_recall": 0,
+      "name_f1": 0,
+      "price_exact": 0,
+      "item_f1": 0,
+      "matched_name_cer": 0
+     },
+     "hard": {
+      "gold": 218,
+      "pred": 159,
+      "detect_recall": 0.624,
+      "name_precision": 0.233,
+      "name_recall": 0.17,
+      "name_f1": 0.196,
+      "price_exact": 0.518,
+      "item_f1": 0.159,
+      "matched_name_cer": 0.148
+     }
+    }
+   }
+  },
+  "PP-OCRv5 원본": {
+   "real_test": {
+    "set": "real",
+    "split": "test",
+    "n": 5,
+    "gold": 67,
+    "pred": 52,
+    "detect_recall": 0.672,
+    "name_precision": 0.538,
+    "name_recall": 0.418,
+    "name_f1": 0.471,
+    "price_exact": 0.627,
+    "item_f1": 0.42,
+    "matched_name_cer": 0.096,
+    "by_level": {}
+   },
+   "synth_test": {
+    "set": "synth",
+    "split": "test",
+    "n": 36,
+    "gold": 592,
+    "pred": 559,
+    "detect_recall": 0.921,
+    "name_precision": 0.859,
+    "name_recall": 0.811,
+    "name_f1": 0.834,
+    "price_exact": 0.916,
+    "item_f1": 0.829,
+    "matched_name_cer": 0.021,
+    "by_level": {
+     "easy": {
+      "gold": 174,
+      "pred": 163,
+      "detect_recall": 0.902,
+      "name_precision": 0.89,
+      "name_recall": 0.833,
+      "name_f1": 0.861,
+      "price_exact": 0.891,
+      "item_f1": 0.849,
+      "matched_name_cer": 0.012
+     },
+     "mid": {
+      "gold": 186,
+      "pred": 184,
+      "detect_recall": 0.989,
+      "name_precision": 0.853,
+      "name_recall": 0.844,
+      "name_f1": 0.849,
+      "price_exact": 0.989,
+      "item_f1": 0.849,
+      "matched_name_cer": 0.028
+     },
+     "rotated": {
+      "gold": 14,
+      "pred": 14,
+      "detect_recall": 1,
+      "name_precision": 1,
+      "name_recall": 1,
+      "name_f1": 1,
+      "price_exact": 0.929,
+      "item_f1": 0.929,
+      "matched_name_cer": 0
+     },
+     "hard": {
+      "gold": 218,
+      "pred": 198,
+      "detect_recall": 0.872,
+      "name_precision": 0.828,
+      "name_recall": 0.752,
+      "name_f1": 0.788,
+      "price_exact": 0.872,
+      "item_f1": 0.788,
+      "matched_name_cer": 0.024
+     }
+    }
+   }
+  },
+  "DessertPick (PP-OCRv5 + 학습한 인식기)": {
+   "real_test": {
+    "set": "real",
+    "split": "test",
+    "n": 5,
+    "gold": 67,
+    "pred": 57,
+    "detect_recall": 0.687,
+    "name_precision": 0.561,
+    "name_recall": 0.478,
+    "name_f1": 0.516,
+    "price_exact": 0.657,
+    "item_f1": 0.484,
+    "matched_name_cer": 0.067,
+    "by_level": {}
+   },
+   "synth_test": {
+    "set": "synth",
+    "split": "test",
+    "n": 36,
+    "gold": 592,
+    "pred": 583,
+    "detect_recall": 0.966,
+    "name_precision": 0.935,
+    "name_recall": 0.921,
+    "name_f1": 0.928,
+    "price_exact": 0.963,
+    "item_f1": 0.924,
+    "matched_name_cer": 0.01,
+    "by_level": {
+     "easy": {
+      "gold": 174,
+      "pred": 166,
+      "detect_recall": 0.92,
+      "name_precision": 0.94,
+      "name_recall": 0.897,
+      "name_f1": 0.918,
+      "price_exact": 0.908,
+      "item_f1": 0.906,
+      "matched_name_cer": 0.005
+     },
+     "mid": {
+      "gold": 186,
+      "pred": 185,
+      "detect_recall": 0.995,
+      "name_precision": 0.935,
+      "name_recall": 0.93,
+      "name_f1": 0.933,
+      "price_exact": 0.995,
+      "item_f1": 0.933,
+      "matched_name_cer": 0.015
+     },
+     "rotated": {
+      "gold": 14,
+      "pred": 14,
+      "detect_recall": 1,
+      "name_precision": 1,
+      "name_recall": 1,
+      "name_f1": 1,
+      "price_exact": 1,
+      "item_f1": 1,
+      "matched_name_cer": 0
+     },
+     "hard": {
+      "gold": 218,
+      "pred": 218,
+      "detect_recall": 0.977,
+      "name_precision": 0.927,
+      "name_recall": 0.927,
+      "name_f1": 0.927,
+      "price_exact": 0.977,
+      "item_f1": 0.927,
+      "matched_name_cer": 0.011
+     }
+    }
+   }
+  }
+ }
+}

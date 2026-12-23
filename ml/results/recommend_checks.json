@@ -1,0 +1,22 @@
+{
+ "cases": 660,
+ "in_menu": 660,
+ "at_most_3": 660,
+ "no_duplicate": 660,
+ "deterministic": 660,
+ "has_reason": 660,
+ "avoid_respected": 180,
+ "avoid_cases": 180,
+ "decaf_filter": 60,
+ "decaf_cases": 60,
+ "no_invented_nutrition": 660,
+ "avg_sweetness": {
+  "menu": 2.52,
+  "sweet_mode": 2.93,
+  "low_cal_mode": 2.18
+ },
+ "distinct_type_ratio": 0.99,
+ "distinct_top1": 21,
+ "avg_ms": 0.79,
+ "note": "규칙 준수와 의도 방향만 확인한 값이며 사람의 만족도를 측정한 값이 아니다."
+}

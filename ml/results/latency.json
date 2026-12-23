@@ -1,0 +1,12 @@
+{
+ "설명": "앱에서 샘플 메뉴판 사진을 고른 뒤 결과가 나올 때까지. Ryzen 7 7735HS, Chromium, WASM 4스레드, 다른 작업이 함께 돌던 상태",
+ "server_build": {
+  "isolated": true,
+  "first_ms": 4452,
+  "p50_ms": 1903,
+  "max_ms": 2410,
+  "runs": 7
+ },
+ "static_first_visit_sec": 10.4,
+ "휴대폰": "미측정"
+}

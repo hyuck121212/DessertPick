@@ -1,0 +1,839 @@
+[
+ {
+  "id": "b16f9818-91d6-4987-b839-9f16ef4c6940",
+  "split": "test",
+  "desc": "곰커피 (카페, 칠판 손글씨)",
+  "kind": "cafe",
+  "items": [
+   {
+    "name": "에스프레소 솔로",
+    "prices": [
+     2500
+    ]
+   },
+   {
+    "name": "도피오",
+    "prices": [
+     3000
+    ]
+   },
+   {
+    "name": "아메리카노",
+    "prices": [
+     2500
+    ]
+   },
+   {
+    "name": "카페라떼",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "카푸치노",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "카페모카",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "카라멜마키아또",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "마키아또",
+    "prices": [
+     3000
+    ]
+   },
+   {
+    "name": "샤커레또",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "핸드드립",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "아포카토",
+    "prices": [
+     4500
+    ]
+   },
+   {
+    "name": "콘파나",
+    "prices": [
+     3000
+    ]
+   },
+   {
+    "name": "더치커피",
+    "prices": [
+     4500
+    ]
+   },
+   {
+    "name": "그린카푸치노",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "쵸코카푸치노",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "곡물카푸치노",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "생과일쥬스",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "아이스티",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "과일소다수",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "허브티",
+    "prices": [
+     3500
+    ]
+   }
+  ],
+  "source": {
+   "title": "관저동 곰커피의 메뉴판",
+   "url": "https://live.staticflickr.com/2759/5820551220_cfc7ba903d_b.jpg",
+   "page": "https://www.flickr.com/photos/28021450@N05/5820551220",
+   "author": "TFurban",
+   "license": "by-sa",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ },
+ {
+  "id": "19a685b3-65b0-436c-a340-923180dd8d9a",
+  "split": "test",
+  "desc": "카페클라우드 (카페, 심한 원근)",
+  "kind": "cafe",
+  "items": [
+   {
+    "name": "아메리카노",
+    "prices": [
+     2500
+    ]
+   },
+   {
+    "name": "카푸치노",
+    "prices": [
+     3000
+    ]
+   },
+   {
+    "name": "카페라떼",
+    "prices": [
+     3000
+    ]
+   },
+   {
+    "name": "카페모카",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "카라멜 마끼아또",
+    "prices": [
+     3500
+    ]
+   },
+   {
+    "name": "인도네시아 만델링",
+    "prices": [
+     4500
+    ]
+   },
+   {
+    "name": "브라질",
+    "prices": [
+     4500
+    ]
+   },
+   {
+    "name": "예르가체프",
+    "prices": [
+     4500
+    ]
+   },
+   {
+    "name": "케냐AA",
+    "prices": [
+     5000
+    ]
+   },
+   {
+    "name": "카모마일",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "페퍼민트",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "로즈마리",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "레몬그라스",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "라벤더",
+    "prices": [
+     4000
+    ]
+   },
+   {
+    "name": "핑크로즈",
+    "prices": [
+     5000
+    ]
+   },
+   {
+    "name": "치즈케익",
+    "prices": [
+     3000
+    ]
+   }
+  ],
+  "source": {
+   "title": "학교앞 카페클라우드의 메뉴판",
+   "url": "https://live.staticflickr.com/5054/5567865490_ec3009d301_b.jpg",
+   "page": "https://www.flickr.com/photos/28021450@N05/5567865490",
+   "author": "TFurban",
+   "license": "by-sa",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ },
+ {
+  "id": "e47bc929-4a7b-4bda-995e-b637be9f452e",
+  "split": "test",
+  "desc": "향미 (중식, 2단 가격)",
+  "kind": "restaurant",
+  "items": [
+   {
+    "name": "사천탕수육",
+    "prices": [
+     26000,
+     16000
+    ]
+   },
+   {
+    "name": "탕수육",
+    "prices": [
+     25000,
+     15000
+    ]
+   },
+   {
+    "name": "라조육",
+    "prices": [
+     28000,
+     20000
+    ]
+   },
+   {
+    "name": "징장육스",
+    "prices": [
+     28000,
+     20000
+    ]
+   },
+   {
+    "name": "고추잡채",
+    "prices": [
+     28000,
+     20000
+    ]
+   },
+   {
+    "name": "부추잡채",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "위샹러우스",
+    "prices": [
+     28000,
+     20000
+    ]
+   },
+   {
+    "name": "양장피",
+    "prices": [
+     25000
+    ]
+   },
+   {
+    "name": "깐풍육",
+    "prices": [
+     28000,
+     20000
+    ]
+   },
+   {
+    "name": "동파육",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "위샹채즈",
+    "prices": [
+     28000,
+     20000
+    ]
+   },
+   {
+    "name": "난자완자",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "오향장육",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "쇠고기탕수육",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "쇠고기튀김",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "홍소쇠고기",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "깐풍쇠고기",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "라조쇠고기",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "샐러리소고기볶음",
+    "prices": [
+     35000,
+     22000
+    ]
+   }
+  ],
+  "source": {
+   "title": "명동 향미 메뉴판",
+   "url": "https://live.staticflickr.com/673/32277291823_0a184b2091_b.jpg",
+   "page": "https://www.flickr.com/photos/112024099@N03/32277291823",
+   "author": "chomjong",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ },
+ {
+  "id": "55e47473-074f-4f78-b6d1-3ba02c51ecc9",
+  "split": "test",
+  "desc": "향미 (중식, 2단 가격)",
+  "kind": "restaurant",
+  "items": [
+   {
+    "name": "유산슬",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "팔보채",
+    "prices": [
+     35000,
+     25000
+    ]
+   },
+   {
+    "name": "굴튀김",
+    "prices": [
+     32000,
+     22000
+    ]
+   },
+   {
+    "name": "조개볶음",
+    "prices": [
+     20000,
+     15000
+    ]
+   },
+   {
+    "name": "전가복",
+    "prices": [
+     95000,
+     65000
+    ]
+   },
+   {
+    "name": "오룡해삼",
+    "prices": [
+     85000,
+     65000
+    ]
+   },
+   {
+    "name": "해삼탕",
+    "prices": [
+     100000,
+     80000
+    ]
+   },
+   {
+    "name": "해삼쥬스",
+    "prices": [
+     100000,
+     80000
+    ]
+   }
+  ],
+  "source": {
+   "title": "명동 향미 메뉴판",
+   "url": "https://live.staticflickr.com/3688/32965399961_bed6b0a93f_b.jpg",
+   "page": "https://www.flickr.com/photos/112024099@N03/32965399961",
+   "author": "chomjong",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ },
+ {
+  "id": "ed413113-a518-4a33-8576-e290a30ba1d9",
+  "split": "test",
+  "desc": "방콕야시장 (손글씨, 천원 단위)",
+  "kind": "restaurant",
+  "items": [
+   {
+    "name": "싱하 Singha",
+    "prices": [
+     6000
+    ]
+   },
+   {
+    "name": "리오 LEO",
+    "prices": [
+     6000
+    ]
+   },
+   {
+    "name": "창 Chang",
+    "prices": [
+     5000
+    ]
+   },
+   {
+    "name": "콜라, 사이다",
+    "prices": [
+     2000
+    ]
+   }
+  ],
+  "source": {
+   "title": "방콕야시장 메뉴판",
+   "url": "https://live.staticflickr.com/4260/34492662834_b973d477b4_b.jpg",
+   "page": "https://www.flickr.com/photos/112024099@N03/34492662834",
+   "author": "chomjong",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ },
+ {
+  "id": "40660cdd-4613-417c-b80e-297829fbf0c5",
+  "split": "dev",
+  "desc": "모래내설렁탕 (저해상도 벽면)",
+  "kind": "restaurant",
+  "items": [
+   {
+    "name": "설농탕",
+    "prices": [
+     8000
+    ]
+   },
+   {
+    "name": "가마솥밥 설농탕",
+    "prices": [
+     9000
+    ]
+   },
+   {
+    "name": "특설농탕",
+    "prices": [
+     10000
+    ]
+   },
+   {
+    "name": "양곰탕",
+    "prices": [
+     10000
+    ]
+   },
+   {
+    "name": "도가니탕",
+    "prices": [
+     13000
+    ]
+   },
+   {
+    "name": "꼬리곰탕",
+    "prices": [
+     16000
+    ]
+   },
+   {
+    "name": "우족탕",
+    "prices": [
+     16000
+    ]
+   },
+   {
+    "name": "해장국",
+    "prices": [
+     7000
+    ]
+   }
+  ],
+  "source": {
+   "title": "모래내설렁탕 메뉴판",
+   "url": "https://live.staticflickr.com/6143/5954739828_40b115b097.jpg",
+   "page": "https://www.flickr.com/photos/28021450@N05/5954739828",
+   "author": "TFurban",
+   "license": "by-sa",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ },
+ {
+  "id": "d2312e7d-961b-4b61-a67c-73b2a84ff309",
+  "split": "dev",
+  "desc": "개화 (중식, 가격이 이름 아래)",
+  "kind": "restaurant",
+  "items": [
+   {
+    "name": "짬뽕밥",
+    "prices": [
+     6500
+    ]
+   },
+   {
+    "name": "잡채밥",
+    "prices": [
+     8000
+    ]
+   },
+   {
+    "name": "마파두부밥",
+    "prices": [
+     7500
+    ]
+   },
+   {
+    "name": "삼선볶음밥",
+    "prices": [
+     7500
+    ]
+   },
+   {
+    "name": "새우볶음밥",
+    "prices": [
+     7500
+    ]
+   },
+   {
+    "name": "송이밥",
+    "prices": [
+     7500
+    ]
+   },
+   {
+    "name": "잡탕밥",
+    "prices": [
+     13000
+    ]
+   },
+   {
+    "name": "유산슬밥",
+    "prices": [
+     13000
+    ]
+   }
+  ],
+  "source": {
+   "title": "명동 개화 중국집 메뉴판",
+   "url": "https://live.staticflickr.com/5750/25316556809_a156c79602_b.jpg",
+   "page": "https://www.flickr.com/photos/112024099@N03/25316556809",
+   "author": "chomjong",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ },
+ {
+  "id": "133c12cc-b646-4f79-97bc-e9ce95568e67",
+  "split": "dev",
+  "desc": "개화 (중식, 가격이 이름 아래)",
+  "kind": "restaurant",
+  "items": [
+   {
+    "name": "유산슬",
+    "prices": [
+     38000
+    ]
+   },
+   {
+    "name": "팔보채",
+    "prices": [
+     40000
+    ]
+   },
+   {
+    "name": "새우튀김",
+    "prices": [
+     40000
+    ]
+   },
+   {
+    "name": "깐쇼새우",
+    "prices": [
+     40000
+    ]
+   },
+   {
+    "name": "깐풍새우",
+    "prices": [
+     40000
+    ]
+   },
+   {
+    "name": "탕수새우",
+    "prices": [
+     40000
+    ]
+   },
+   {
+    "name": "금수우룡해삼",
+    "prices": [
+     85000
+    ]
+   },
+   {
+    "name": "해삼쥬스",
+    "prices": [
+     85000
+    ]
+   },
+   {
+    "name": "해삼탕",
+    "prices": [
+     80000
+    ]
+   },
+   {
+    "name": "모듬해물(전가복)",
+    "prices": [
+     85000
+    ]
+   }
+  ],
+  "source": {
+   "title": "명동 개화 중국집 메뉴판",
+   "url": "https://live.staticflickr.com/5681/25316574129_44bf384d29_b.jpg",
+   "page": "https://www.flickr.com/photos/112024099@N03/25316574129",
+   "author": "chomjong",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ },
+ {
+  "id": "e5e002cb-e4d0-43cd-85f5-1e3825d95f90",
+  "split": "dev",
+  "desc": "금화 (중식)",
+  "kind": "restaurant",
+  "items": [
+   {
+    "name": "A 코스",
+    "prices": [
+     15000
+    ]
+   },
+   {
+    "name": "B 코스",
+    "prices": [
+     15000
+    ]
+   },
+   {
+    "name": "C 코스",
+    "prices": [
+     20000
+    ]
+   },
+   {
+    "name": "D 코스",
+    "prices": [
+     25000
+    ]
+   },
+   {
+    "name": "스페샬 코스",
+    "prices": [
+     30000
+    ]
+   },
+   {
+    "name": "금화 코스",
+    "prices": [
+     40000
+    ]
+   }
+  ],
+  "source": {
+   "title": "창원 스포츠파크 금화 중국집 메뉴판",
+   "url": "https://live.staticflickr.com/8899/29846040715_94493c8206_b.jpg",
+   "page": "https://www.flickr.com/photos/112024099@N03/29846040715",
+   "author": "chomjong",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ },
+ {
+  "id": "8d058676-a507-43c2-bb30-07c161ce0bb4",
+  "split": "dev",
+  "desc": "금화 (중식)",
+  "kind": "restaurant",
+  "items": [
+   {
+    "name": "열짬뽕",
+    "prices": [
+     7000,
+     8000
+    ]
+   },
+   {
+    "name": "열짜장 1단계",
+    "prices": [
+     8000,
+     9000
+    ]
+   },
+   {
+    "name": "열짜장 2단계",
+    "prices": [
+     8000,
+     9000
+    ]
+   },
+   {
+    "name": "공부가주",
+    "prices": [
+     50000
+    ]
+   },
+   {
+    "name": "죽엽청주",
+    "prices": [
+     50000
+    ]
+   },
+   {
+    "name": "연태꾸냥",
+    "prices": [
+     50000
+    ]
+   },
+   {
+    "name": "연태꾸냥",
+    "prices": [
+     25000
+    ]
+   },
+   {
+    "name": "고량주",
+    "prices": [
+     12000
+    ]
+   },
+   {
+    "name": "맥주, 소주",
+    "prices": [
+     4000
+    ]
+   }
+  ],
+  "source": {
+   "title": "창원 스포츠파크 금화 중국집 메뉴판",
+   "url": "https://live.staticflickr.com/8097/29846056515_c94856e72a_b.jpg",
+   "page": "https://www.flickr.com/photos/112024099@N03/29846056515",
+   "author": "chomjong",
+   "license": "by",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ }
+]

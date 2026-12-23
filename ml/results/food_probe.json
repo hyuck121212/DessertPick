@@ -1,0 +1,57 @@
+{
+ "convnext_nano.in12k_ft_in1k": {
+  "linear_probe_val": {
+   "top1": 0.7469,
+   "top3": 0.9086,
+   "macro_f1": 0.7102,
+   "l2": 0.01
+  },
+  "dim": 640,
+  "sec": 31
+ },
+ "efficientnet_b0.ra4_e3600_r224_in1k": {
+  "linear_probe_val": {
+   "top1": 0.6693,
+   "top3": 0.8557,
+   "macro_f1": 0.6243,
+   "l2": 0.01
+  },
+  "dim": 1280,
+  "sec": 36
+ },
+ "mobilenetv3_large_100.ra4_e3600_r224_in1k": {
+  "linear_probe_val": {
+   "top1": 0.6592,
+   "top3": 0.868,
+   "macro_f1": 0.6052,
+   "l2": 0.01
+  },
+  "dim": 1280,
+  "sec": 35
+ },
+ "mobilenetv4_conv_medium.e500_r256_in1k": {
+  "linear_probe_val": {
+   "top1": 0.6606,
+   "top3": 0.8738,
+   "macro_f1": 0.618,
+   "l2": 0.01
+  },
+  "dim": 1280,
+  "sec": 38
+ },
+ "openclip_ViT-B-32-SigLIP2-256_webli": {
+  "zero_shot_val": {
+   "top1": 0.636,
+   "top3": 0.8361,
+   "macro_f1": 0.6251
+  },
+  "linear_probe_val": {
+   "top1": 0.802,
+   "top3": 0.9362,
+   "macro_f1": 0.7583,
+   "l2": 0.01
+  },
+  "dim": 768,
+  "sec": 24
+ }
+}

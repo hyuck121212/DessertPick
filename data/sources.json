@@ -1,0 +1,146 @@
+{
+ "checked": "2026-12-23",
+ "note": "용도별 원본, 이용 조건, 확인한 체크섬. 원본 파일은 저장소에 넣지 않고 스크립트로 다시 받는다.",
+ "sources": [
+  {
+   "name": "전국통합식품영양성분정보(음식) 표준데이터",
+   "provider": "식품의약품안전처 / 공공데이터포털",
+   "url": "https://www.data.go.kr/data/15100070/standard.do",
+   "license": "이용허락범위 제한 없음",
+   "use": "제품명·영양 값 DB, 합성 메뉴판 어휘",
+   "version": "데이터 기준일 2026-11-25, 19,669건",
+   "retrieved": "2026-12-23",
+   "sha256": "ff42f7b2b9310f3b7b09765201887a2a887b9486f9a460eb2555e43e50c0038a",
+   "redistributed": "가공본: public/data/catalog.json, data/dessertpick.db",
+   "script": "data/scripts/fetch_nutrition.py"
+  },
+  {
+   "name": "Open Images V7 (사람이 확인한 이미지 라벨)",
+   "provider": "Google / 사진: Flickr 이용자",
+   "url": "https://storage.googleapis.com/openimages/web/index.html",
+   "license": "사진 CC BY 2.0, 라벨 CC BY 4.0",
+   "use": "디저트·음료 분류 학습/검증/평가",
+   "version": "V7에서 고른 10,748장",
+   "retrieved": "2026-12-23",
+   "redistributed": "사진은 배포하지 않음. 목록과 작가: data/attribution/openimages.csv",
+   "script": "ml/food/{stream_filter,select_images,download_images,dataset}.py"
+  },
+  {
+   "name": "실제 메뉴판 사진 10장",
+   "provider": "Openverse 검색 → Flickr 이용자",
+   "url": "https://openverse.org",
+   "license": "CC BY 2.0 / CC BY-SA 2.0",
+   "use": "OCR 개발(5장)·평가(5장). 학습에는 쓰지 않음",
+   "version": "data/attribution/menu_photos.json 참고",
+   "retrieved": "2026-12-23",
+   "redistributed": "사진은 배포하지 않음. 직접 옮겨 적은 정답만 포함",
+   "script": "ml/ocr/fetch_real_menus.py"
+  },
+  {
+   "name": "PP-OCRv5 mobile det (ONNX)",
+   "provider": "PaddlePaddle",
+   "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det_onnx",
+   "license": "Apache-2.0",
+   "use": "글줄 위치 찾기",
+   "retrieved": "2026-12-23",
+   "sha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d",
+   "redistributed": "public/models/menu-det.onnx"
+  },
+  {
+   "name": "korean PP-OCRv5 mobile rec (ONNX·safetensors)",
+   "provider": "PaddlePaddle",
+   "url": "https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec",
+   "license": "Apache-2.0",
+   "use": "글자 읽기의 시작 가중치",
+   "retrieved": "2026-12-23",
+   "sha256": "92f0b7785e64fc9090106a241cf4c1eb97472824558272751b88a2a4476d3a08",
+   "redistributed": "헤드를 다시 학습한 파생본: public/models/menu-rec-ko.onnx"
+  },
+  {
+   "name": "ConvNeXt-Nano (in12k_ft_in1k)",
+   "provider": "timm (Hugging Face)",
+   "url": "https://huggingface.co/timm/convnext_nano.in12k_ft_in1k",
+   "version": "f185680dbe452e7d20db71f4e5020b89fe708945",
+   "license": "Apache-2.0",
+   "use": "디저트·음료 분류의 시작 가중치",
+   "retrieved": "2026-12-23",
+   "redistributed": "마지막 단계를 다시 학습한 파생본: public/models/food-cls.onnx"
+  },
+  {
+   "name": "SigLIP 2 ViT-B/32-256",
+   "provider": "Google / timm (Hugging Face)",
+   "url": "https://huggingface.co/timm/ViT-B-32-SigLIP2-256",
+   "version": "cd1efb47643f2794413dd79ef24397c175032780",
+   "license": "Apache-2.0",
+   "use": "분류 비교와 학습 때의 교사 모델",
+   "retrieved": "2026-12-23",
+   "redistributed": "배포하지 않음"
+  },
+  {
+   "name": "비교용 분류 백본 (MobileNetV3, MobileNetV4, EfficientNet-B0)",
+   "provider": "timm (Hugging Face)",
+   "url": "https://huggingface.co/timm",
+   "license": "Apache-2.0",
+   "use": "성능 비교",
+   "retrieved": "2026-12-23",
+   "redistributed": "배포하지 않음"
+  },
+  {
+   "name": "비교용 OCR (Tesseract kor·eng, EasyOCR ko·en, PP-OCRv6 검출기)",
+   "provider": "tesseract-ocr, JaidedAI, PaddlePaddle",
+   "url": "https://github.com/tesseract-ocr/tessdata",
+   "license": "Apache-2.0",
+   "use": "성능 비교",
+   "retrieved": "2026-12-23",
+   "redistributed": "배포하지 않음"
+  },
+  {
+   "name": "Google Fonts 한글 글꼴 26종",
+   "provider": "각 글꼴 제작자 / Google Fonts",
+   "url": "https://github.com/google/fonts/tree/main/ofl",
+   "license": "SIL OFL 1.1",
+   "use": "합성 글줄·메뉴판 (학습 17종, 검증·평가 9종으로 분리)",
+   "retrieved": "2026-12-23",
+   "redistributed": "글꼴 파일은 배포하지 않음",
+   "script": "ml/ocr/fetch_fonts.py"
+  },
+  {
+   "name": "Geist",
+   "provider": "Vercel, basement.studio",
+   "url": "https://github.com/vercel/geist-font",
+   "license": "SIL OFL 1.1",
+   "use": "앱 영문 글꼴 (원본 앱과 같은 글꼴)",
+   "redistributed": "app/fonts/Geist-Variable.woff2"
+  },
+  {
+   "name": "ONNX Runtime Web",
+   "provider": "Microsoft",
+   "url": "https://github.com/microsoft/onnxruntime",
+   "license": "MIT",
+   "use": "브라우저 추론",
+   "redistributed": "npm 설치 때 public/ort 로 복사"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Food-101",
+   "why": "사진 이용 조건이 데이터셋에 명시되지 않음"
+  },
+  {
+   "name": "AI Hub 음식 이미지·한국어 OCR",
+   "why": "회원 가입과 이용 승인이 필요하고 재배포가 제한됨"
+  },
+  {
+   "name": "DINOv3 가중치",
+   "why": "별도 라이선스 동의가 필요함"
+  },
+  {
+   "name": "ConvNeXt V2 가중치",
+   "why": "비상업 조건(CC BY-NC 4.0)"
+  },
+  {
+   "name": "카페 공식 홈페이지 메뉴·가격",
+   "why": "수집·재배포 허용 조건을 확인하지 못해 가격은 사용자의 메뉴판과 입력만 사용"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "b16f9818-91d6-4987-b839-9f16ef4c6940",
+  "split": "test",
+  "author": "TFurban",
+  "page": "https://www.flickr.com/photos/28021450@N05/5820551220",
+  "license": "CC BY-SA 2.0",
+  "sha256": "0e615737eb75e4e793ff16d685fb8db95035b32f18225e58d5801cefc10f9327"
+ },
+ {
+  "id": "19a685b3-65b0-436c-a340-923180dd8d9a",
+  "split": "test",
+  "author": "TFurban",
+  "page": "https://www.flickr.com/photos/28021450@N05/5567865490",
+  "license": "CC BY-SA 2.0",
+  "sha256": "9bf517201cbf5bcda16344bf96380d4c15b6f683d2e35bbc684f9b3965cab3b5"
+ },
+ {
+  "id": "e47bc929-4a7b-4bda-995e-b637be9f452e",
+  "split": "test",
+  "author": "chomjong",
+  "page": "https://www.flickr.com/photos/112024099@N03/32277291823",
+  "license": "CC BY 2.0",
+  "sha256": "af8124515138d32299eb733ebcc6732d2308208af7fff28071ed6578e552c8c4"
+ },
+ {
+  "id": "55e47473-074f-4f78-b6d1-3ba02c51ecc9",
+  "split": "test",
+  "author": "chomjong",
+  "page": "https://www.flickr.com/photos/112024099@N03/32965399961",
+  "license": "CC BY 2.0",
+  "sha256": "9e07a0d040f577f5314dc8a059c7810e1a0983168d1f710c7fa35221f3271564"
+ },
+ {
+  "id": "ed413113-a518-4a33-8576-e290a30ba1d9",
+  "split": "test",
+  "author": "chomjong",
+  "page": "https://www.flickr.com/photos/112024099@N03/34492662834",
+  "license": "CC BY 2.0",
+  "sha256": "bda61e1306778161d6361e9938acd9ac41d63c765ee48cdc15b12e582513ccf7"
+ },
+ {
+  "id": "40660cdd-4613-417c-b80e-297829fbf0c5",
+  "split": "dev",
+  "author": "TFurban",
+  "page": "https://www.flickr.com/photos/28021450@N05/5954739828",
+  "license": "CC BY-SA 2.0",
+  "sha256": "5c017b9b0fb4aa6ee56b99819452c50bbfe892658118ebc23c45d243516da471"
+ },
+ {
+  "id": "d2312e7d-961b-4b61-a67c-73b2a84ff309",
+  "split": "dev",
+  "author": "chomjong",
+  "page": "https://www.flickr.com/photos/112024099@N03/25316556809",
+  "license": "CC BY 2.0",
+  "sha256": "013709eef87f0444376f068f8961816134f2e733e40a82248b74e6bf686e10e6"
+ },
+ {
+  "id": "133c12cc-b646-4f79-97bc-e9ce95568e67",
+  "split": "dev",
+  "author": "chomjong",
+  "page": "https://www.flickr.com/photos/112024099@N03/25316574129",
+  "license": "CC BY 2.0",
+  "sha256": "45f0326c49562f25ff7aa55b83aa2144bd3bca3637622d2def8951c1695fbe10"
+ },
+ {
+  "id": "e5e002cb-e4d0-43cd-85f5-1e3825d95f90",
+  "split": "dev",
+  "author": "chomjong",
+  "page": "https://www.flickr.com/photos/112024099@N03/29846040715",
+  "license": "CC BY 2.0",
+  "sha256": "7432ea936c1e147f11ff921da23e2543fe7298306b5d1761131008db79f2d458"
+ },
+ {
+  "id": "8d058676-a507-43c2-bb30-07c161ce0bb4",
+  "split": "dev",
+  "author": "chomjong",
+  "page": "https://www.flickr.com/photos/112024099@N03/29846056515",
+  "license": "CC BY 2.0",
+  "sha256": "f2df28b773e06e77a808a1e224611ef995fa63d5b585473533d709873e6ff815"
+ }
+]

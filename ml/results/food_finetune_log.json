@@ -1,0 +1,68 @@
+{
+ "args": {
+  "mode": "train",
+  "name": "convnext_nano.in12k_ft_in1k",
+  "epochs": 10,
+  "minutes": 40.0,
+  "lr": 0.0002,
+  "bs": 48,
+  "teacher": "openclip_ViT-B-32-SigLIP2-256_webli",
+  "views": 2
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "top1": 0.7469,
+   "top3": 0.9086,
+   "macro_f1": 0.7102
+  },
+  {
+   "epoch": 1,
+   "loss": 1.259,
+   "sec": 362,
+   "top1": 0.7839,
+   "top3": 0.926,
+   "macro_f1": 0.7391
+  },
+  {
+   "epoch": 2,
+   "loss": 1.067,
+   "sec": 761,
+   "top1": 0.7875,
+   "top3": 0.9369,
+   "macro_f1": 0.7458
+  },
+  {
+   "epoch": 3,
+   "loss": 0.961,
+   "sec": 1235,
+   "top1": 0.7948,
+   "top3": 0.9369,
+   "macro_f1": 0.7589
+  },
+  {
+   "epoch": 4,
+   "loss": 0.926,
+   "sec": 1679,
+   "top1": 0.7919,
+   "top3": 0.9405,
+   "macro_f1": 0.7543
+  },
+  {
+   "epoch": 5,
+   "loss": 0.848,
+   "sec": 2220,
+   "top1": 0.7955,
+   "top3": 0.9333,
+   "macro_f1": 0.7606
+  },
+  {
+   "epoch": 6,
+   "loss": 0.74,
+   "sec": 2650,
+   "top1": 0.7875,
+   "top3": 0.9369,
+   "macro_f1": 0.7471
+  }
+ ]
+}

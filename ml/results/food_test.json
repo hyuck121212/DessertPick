@@ -1,0 +1,226 @@
+{
+ "split": "test",
+ "n": 1921,
+ "model_sha256": "1b3bc53e5498ac7cd273c0a9392a070f203eb24da1dcdcb4f7dd02a11db04983",
+ "temperature": 0.85,
+ "threshold": 0.53,
+ "top1": 0.7991,
+ "top3": 0.9412,
+ "macro_f1": 0.7732,
+ "ece_before": 0.0454,
+ "ece_after": 0.0221,
+ "abstention": {
+  "answered_food": 0.821,
+  "accuracy_when_answered": 0.858,
+  "non_food_wrongly_answered": 0.039,
+  "top3_contains_answer_on_food": 0.937
+ },
+ "p50_ms": 101.5,
+ "p95_ms": 184.1,
+ "per_class": {
+  "cake": {
+   "n": 108,
+   "precision": 0.702,
+   "recall": 0.741,
+   "f1": 0.721
+  },
+  "cheesecake": {
+   "n": 43,
+   "precision": 0.686,
+   "recall": 0.814,
+   "f1": 0.745
+  },
+  "tiramisu": {
+   "n": 21,
+   "precision": 0.737,
+   "recall": 0.667,
+   "f1": 0.7
+  },
+  "roll_cake": {
+   "n": 16,
+   "precision": 0.923,
+   "recall": 0.75,
+   "f1": 0.828
+  },
+  "cupcake_muffin": {
+   "n": 106,
+   "precision": 0.871,
+   "recall": 0.764,
+   "f1": 0.814
+  },
+  "brownie": {
+   "n": 74,
+   "precision": 0.803,
+   "recall": 0.77,
+   "f1": 0.786
+  },
+  "cookie": {
+   "n": 109,
+   "precision": 0.75,
+   "recall": 0.826,
+   "f1": 0.786
+  },
+  "macaron": {
+   "n": 68,
+   "precision": 0.968,
+   "recall": 0.897,
+   "f1": 0.931
+  },
+  "croissant": {
+   "n": 55,
+   "precision": 0.857,
+   "recall": 0.873,
+   "f1": 0.865
+  },
+  "scone": {
+   "n": 36,
+   "precision": 0.735,
+   "recall": 0.694,
+   "f1": 0.714
+  },
+  "bagel": {
+   "n": 39,
+   "precision": 0.9,
+   "recall": 0.692,
+   "f1": 0.783
+  },
+  "doughnut": {
+   "n": 79,
+   "precision": 0.788,
+   "recall": 0.848,
+   "f1": 0.817
+  },
+  "waffle": {
+   "n": 74,
+   "precision": 0.863,
+   "recall": 0.851,
+   "f1": 0.857
+  },
+  "pancake": {
+   "n": 107,
+   "precision": 0.908,
+   "recall": 0.832,
+   "f1": 0.868
+  },
+  "tart_pie": {
+   "n": 106,
+   "precision": 0.821,
+   "recall": 0.821,
+   "f1": 0.821
+  },
+  "ice_cream": {
+   "n": 105,
+   "precision": 0.83,
+   "recall": 0.886,
+   "f1": 0.857
+  },
+  "pudding": {
+   "n": 39,
+   "precision": 0.686,
+   "recall": 0.615,
+   "f1": 0.649
+  },
+  "black_coffee": {
+   "n": 60,
+   "precision": 0.623,
+   "recall": 0.633,
+   "f1": 0.628
+  },
+  "milk_coffee": {
+   "n": 94,
+   "precision": 0.765,
+   "recall": 0.83,
+   "f1": 0.796
+  },
+  "iced_coffee": {
+   "n": 39,
+   "precision": 0.647,
+   "recall": 0.564,
+   "f1": 0.603
+  },
+  "tea": {
+   "n": 107,
+   "precision": 0.727,
+   "recall": 0.598,
+   "f1": 0.656
+  },
+  "matcha": {
+   "n": 15,
+   "precision": 0.647,
+   "recall": 0.733,
+   "f1": 0.688
+  },
+  "juice_ade": {
+   "n": 108,
+   "precision": 0.752,
+   "recall": 0.87,
+   "f1": 0.807
+  },
+  "smoothie_shake": {
+   "n": 68,
+   "precision": 0.742,
+   "recall": 0.721,
+   "f1": 0.731
+  },
+  "hot_chocolate": {
+   "n": 15,
+   "precision": 0.833,
+   "recall": 0.667,
+   "f1": 0.741
+  },
+  "other": {
+   "n": 230,
+   "precision": 0.889,
+   "recall": 0.939,
+   "f1": 0.913
+  }
+ },
+ "confusions": [
+  {
+   "answer": "tea",
+   "predicted": "black_coffee",
+   "count": 18
+  },
+  {
+   "answer": "smoothie_shake",
+   "predicted": "juice_ade",
+   "count": 10
+  },
+  {
+   "answer": "black_coffee",
+   "predicted": "milk_coffee",
+   "count": 9
+  },
+  {
+   "answer": "cupcake_muffin",
+   "predicted": "cake",
+   "count": 8
+  },
+  {
+   "answer": "milk_coffee",
+   "predicted": "tea",
+   "count": 7
+  },
+  {
+   "answer": "cake",
+   "predicted": "cheesecake",
+   "count": 6
+  },
+  {
+   "answer": "bagel",
+   "predicted": "doughnut",
+   "count": 6
+  },
+  {
+   "answer": "black_coffee",
+   "predicted": "tea",
+   "count": 6
+  }
+ ],
+ "pytorch": {
+  "top1": 0.7991,
+  "top3": 0.9391,
+  "macro_f1": 0.772,
+  "same_top1_as_app": 0.9818
+ }
+}

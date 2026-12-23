@@ -1,0 +1,54 @@
+{
+ "checkpoint": "ml/runs/rec_head/e2.pt",
+ "real_lines": 115,
+ "rows": [
+  {
+   "alpha": 0,
+   "synth_exact": 0.7513,
+   "synth_cer": 0.0765,
+   "synth_ko": 0.6507,
+   "real_exact": 0.7652,
+   "real_cer": 0.0786
+  },
+  {
+   "alpha": 0.2,
+   "synth_exact": 0.7851,
+   "synth_cer": 0.066,
+   "synth_ko": 0.7013,
+   "real_exact": 0.7652,
+   "real_cer": 0.0709
+  },
+  {
+   "alpha": 0.4,
+   "synth_exact": 0.8274,
+   "synth_cer": 0.0496,
+   "synth_ko": 0.76,
+   "real_exact": 0.7565,
+   "real_cer": 0.0718
+  },
+  {
+   "alpha": 0.6,
+   "synth_exact": 0.8477,
+   "synth_cer": 0.0397,
+   "synth_ko": 0.7947,
+   "real_exact": 0.7652,
+   "real_cer": 0.0709
+  },
+  {
+   "alpha": 0.8,
+   "synth_exact": 0.8511,
+   "synth_cer": 0.0366,
+   "synth_ko": 0.8,
+   "real_exact": 0.7652,
+   "real_cer": 0.0709
+  },
+  {
+   "alpha": 1,
+   "synth_exact": 0.8579,
+   "synth_cer": 0.0356,
+   "synth_ko": 0.816,
+   "real_exact": 0.7391,
+   "real_cer": 0.0777
+  }
+ ]
+}

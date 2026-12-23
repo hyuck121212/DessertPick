@@ -1,0 +1,32 @@
+{
+ "convnext_nano.in12k_ft_in1k": {
+  "top1": 0.7366,
+  "top3": 0.9141,
+  "macro_f1": 0.7108
+ },
+ "efficientnet_b0.ra4_e3600_r224_in1k": {
+  "top1": 0.645,
+  "top3": 0.8563,
+  "macro_f1": 0.5983
+ },
+ "mobilenetv3_large_100.ra4_e3600_r224_in1k": {
+  "top1": 0.6429,
+  "top3": 0.8558,
+  "macro_f1": 0.5898
+ },
+ "mobilenetv4_conv_medium.e500_r256_in1k": {
+  "top1": 0.6543,
+  "top3": 0.8714,
+  "macro_f1": 0.5931
+ },
+ "openclip_ViT-B-32-SigLIP2-256_webli": {
+  "top1": 0.822,
+  "top3": 0.9448,
+  "macro_f1": 0.7847
+ },
+ "openclip_ViT-B-32-SigLIP2-256_webli (zero-shot)": {
+  "top1": 0.6564,
+  "top3": 0.8433,
+  "macro_f1": 0.6481
+ }
+}
