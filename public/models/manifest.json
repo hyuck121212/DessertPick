@@ -1,0 +1,38 @@
+{
+ "version": "5c9b9cbc2ce0",
+ "det": {
+  "file": "menu-det.onnx",
+  "bytes": 4826518,
+  "sha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d"
+ },
+ "rec": {
+  "file": "menu-rec-ko.onnx",
+  "bytes": 13418787,
+  "sha256": "7c501d58da986de0c92381fdcb502535b23049ab92bce3e64043790488fa8784"
+ },
+ "food": {
+  "file": "food-cls.onnx",
+  "bytes": 30061525,
+  "sha256": "1b3bc53e5498ac7cd273c0a9392a070f203eb24da1dcdcb4f7dd02a11db04983",
+  "config": {
+   "size": 224,
+   "mean": [
+    0.485,
+    0.456,
+    0.406
+   ],
+   "std": [
+    0.229,
+    0.224,
+    0.225
+   ],
+   "temperature": 0.85,
+   "threshold": 0.53
+  }
+ },
+ "chars": {
+  "file": "chars.json",
+  "bytes": 83304,
+  "sha256": "b69875c4c41d345c5f280590cc768708494e92dcd81b090e4820cca7e62238f1"
+ }
+}
