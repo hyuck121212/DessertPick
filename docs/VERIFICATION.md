@@ -43,6 +43,7 @@
 | 린트, 타입, 단위 테스트 105개, E2E 17개 | PASS | `npm run lint`, `typecheck`, `test`, `test:e2e`. GitHub에서 새로 받은 복제본에서 E2E를 3회 반복해 51번 모두 통과 |
 | 의존성 취약점 | PASS | `npm audit` 0건 |
 | 정적 배포본(하위 경로, 서버 없음)에서 실제 인식 | PASS | `scripts/check-static.mjs` |
+| 공개된 웹 데모 | PASS | `scripts/check-live.mjs`. 메뉴판·음식 사진 인식, 저장, 오프라인, 외부 전송 없음 |
 | GPT 선택 기능 | 부분 | 가짜 응답으로 API 테스트만 통과. 실제 키로 호출하지 않음 |
 | 실제 휴대폰 | NOT RUN | 데스크톱 브라우저의 모바일 화면 크기로만 확인 |
 | Safari, Firefox | NOT RUN | Chromium만 확인 |

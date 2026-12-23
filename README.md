@@ -2,6 +2,8 @@
 
 메뉴판을 찍으면 지금 마시는 음료와 어울리는 디저트를 **그 메뉴판 안에서** 최대 3개까지 골라 주는 웹 앱입니다.
 
+**[웹에서 바로 써 보기](https://hyuck121212.github.io/DessertPick/)** · 설치 없이 열리고, 처음 한 번만 모델 약 48MB를 내려받습니다.
+
 <p>
   <img src="docs/screens/main.png" width="24%" alt="메인 화면">
   <img src="docs/screens/selection.png" width="24%" alt="조합 선택 화면">
@@ -81,7 +83,7 @@ NEXT_PUBLIC_BASE_PATH=/DessertPick npm run build:static   # 결과: out/
 node scripts/check-static.mjs /DessertPick                # 실제 인식까지 확인
 ```
 
-서버 없이도 OCR, 분류, 추천, 저장이 모두 동작합니다. GPT 기능만 빠집니다. 저장소의 `pages` 워크플로는 직접 실행할 때만 배포합니다.
+서버 없이도 OCR, 분류, 추천, 저장이 모두 동작합니다. GPT 기능만 빠집니다. 지금 공개된 데모도 이 방식이며, 저장소의 `pages` 워크플로를 직접 실행할 때만 새 버전이 배포됩니다.
 </details>
 
 ## 어떻게 동작하나
