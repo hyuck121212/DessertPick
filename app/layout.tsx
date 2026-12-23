@@ -1,34 +1,31 @@
 import type React from "react"
-import type { Metadata } from "next"
-import { Geist, Geist_Mono } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
+import type { Metadata, Viewport } from "next"
+import { asset } from "@/lib/base-path"
 import "./globals.css"
 
-const _geist = Geist({ subsets: ["latin"] })
-const _geistMono = Geist_Mono({ subsets: ["latin"] })
-
 export const metadata: Metadata = {
-  title: "디저트피 - 나만의 디저트 조합 찾기",
+  title: "디저트픽 - 나만의 디저트 조합 찾기",
   description: "메뉴판을 찍고 최고의 디저트 조합을 찾아보세요",
-  generator: "v0.app",
   icons: {
     icon: [
       {
-        url: "/icon-light-32x32.png",
+        url: asset("/icon-light-32x32.png"),
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "/icon-dark-32x32.png",
+        url: asset("/icon-dark-32x32.png"),
         media: "(prefers-color-scheme: dark)",
       },
       {
-        url: "/icon.svg",
+        url: asset("/icon.svg"),
         type: "image/svg+xml",
       },
     ],
-    apple: "/apple-icon.png",
+    apple: asset("/apple-icon.png"),
   },
 }
+
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#fdf4fb" }
 
 export default function RootLayout({
   children,
@@ -39,7 +36,6 @@ export default function RootLayout({
     <html lang="ko">
       <body className={`font-sans antialiased`}>
         {children}
-        <Analytics />
       </body>
     </html>
   )

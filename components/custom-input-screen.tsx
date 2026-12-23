@@ -1,40 +1,36 @@
 "use client"
 
+import Sprinkles from "@/components/sprinkles"
 import { useState } from "react"
+import { ArrowLeft } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 
 interface CustomInputScreenProps {
-  onSubmit: (beverage: string) => void
+  initialBeverage: string
+  onBack: () => void
+  onSubmit: (beverage: string, notes: string) => void
 }
 
-export default function CustomInputScreen({ onSubmit }: CustomInputScreenProps) {
-  const [customBeverage, setCustomBeverage] = useState("")
+export default function CustomInputScreen({ initialBeverage, onBack, onSubmit }: CustomInputScreenProps) {
+  const [customBeverage, setCustomBeverage] = useState(initialBeverage)
   const [notes, setNotes] = useState("")
 
   const handleSubmit = () => {
     if (customBeverage.trim()) {
-      onSubmit(customBeverage)
+      onSubmit(customBeverage, notes)
     }
   }
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center p-6 relative overflow-hidden bg-gradient-to-b from-orange-100 to-yellow-100">
       {/* Sprinkles decoration */}
-      <div className="absolute inset-0 pointer-events-none">
-        {[...Array(50)].map((_, i) => (
-          <div
-            key={i}
-            className="absolute w-2 h-2 rounded-full opacity-40"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              backgroundColor: ["#FFB6D9", "#E5D4FF", "#FFE5D4", "#D4F0FF", "#FFD4E5"][Math.floor(Math.random() * 5)],
-            }}
-          />
-        ))}
-      </div>
+      <Sprinkles count={50} className="opacity-40" />
+
+      <Button onClick={onBack} variant="ghost" size="icon" className="absolute left-6 top-6 z-10 rounded-full" aria-label="뒤로">
+        <ArrowLeft className="h-5 w-5" />
+      </Button>
 
       <div className="relative z-10 flex flex-col items-center gap-8 max-w-md w-full">
         {/* Title Badge */}
@@ -50,6 +46,7 @@ export default function CustomInputScreen({ onSubmit }: CustomInputScreenProps) 
               type="text"
               placeholder="예: 바닐라 라떼, 딸기 스무디..."
               value={customBeverage}
+              maxLength={40}
               onChange={(e) => setCustomBeverage(e.target.value)}
               className="h-12 text-base rounded-2xl border-2"
             />
@@ -63,6 +60,7 @@ export default function CustomInputScreen({ onSubmit }: CustomInputScreenProps) 
               id="notes"
               placeholder="알레르기, 선호하는 맛 등을 입력해주세요..."
               value={notes}
+              maxLength={300}
               onChange={(e) => setNotes(e.target.value)}
               className="min-h-[100px] text-base rounded-2xl border-2 resize-none"
             />

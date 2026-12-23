@@ -1,39 +1,27 @@
 "use client"
+import Sprinkles from "@/components/sprinkles"
+import { asset } from "@/lib/base-path"
 import Image from "next/image"
+import { Button } from "@/components/ui/button"
 
-export default function LoadingScreen() {
+interface LoadingScreenProps {
+  /** 사진을 읽는 동안의 진행 상황 */
+  detail?: string | null
+  /** 사진을 기기 밖으로 보내지 않는 작업인지 */
+  isPrivate?: boolean
+  onCancel?: () => void
+}
+
+export default function LoadingScreen({ detail, isPrivate = true, onCancel }: LoadingScreenProps) {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center p-6 relative overflow-hidden bg-gradient-to-b from-pink-100 to-purple-100">
       {/* Sprinkles decoration */}
-      <div className="absolute inset-0 pointer-events-none">
-        {[...Array(50)].map((_, i) => (
-          <div
-            key={i}
-            className="absolute w-2 h-2 rounded-full opacity-40 animate-pulse"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              backgroundColor: ["#FFB6D9", "#E5D4FF", "#FFE5D4", "#D4F0FF", "#FFD4E5"][Math.floor(Math.random() * 5)],
-              animationDelay: `${Math.random() * 2}s`,
-            }}
-          />
-        ))}
-      </div>
+      <Sprinkles count={50} className="opacity-40" pulse />
 
       <div className="relative z-10 flex flex-col items-center gap-8">
         {/* Animated Octopus */}
         <div className="relative animate-bounce">
-          <Image
-                      src="/octopus_loading.webp"
-                      alt="문어 디저트"
-                      width={180}
-                      height={180}
-                      className="relative z-10"
-                    />
-          {/*<div className="absolute -top-4 left-1/2 -translate-x-1/2 text-5xl animate-pulse">🧁</div>
-          <div className="absolute top-0 right-4 text-3xl animate-pulse" style={{ animationDelay: "0.5s" }}>
-            🍒
-          </div>*/}
+          <Image src={asset("/octopus_loading.webp")} alt="문어 디저트" width={180} height={180} className="relative z-10" priority />
         </div>
 
         {/* Loading text */}
@@ -46,8 +34,25 @@ export default function LoadingScreen() {
           </div>
         </div>
 
+        {detail && (
+          <p role="status" className="text-sm text-muted-foreground text-center">
+            {detail}
+            {isPrivate && (
+              <>
+                <br />
+                사진은 이 기기 안에서만 읽어요
+              </>
+            )}
+          </p>
+        )}
+        {onCancel && (
+          <Button variant="ghost" size="sm" className="rounded-full text-muted-foreground" onClick={onCancel}>
+            취소
+          </Button>
+        )}
+
         {/* Credit */}
-        <p className="text-sm text-muted-foreground mt-8">@낙지탕탕e</p>
+        <p className="text-sm text-muted-foreground mt-8 relative z-10">@낙지탕탕e</p>
       </div>
 
       {/* Wave decoration at bottom */}

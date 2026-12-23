@@ -1,5 +1,7 @@
 "use client"
 
+import Sprinkles from "@/components/sprinkles"
+import { asset } from "@/lib/base-path"
 import type React from "react"
 import Image from "next/image"
 import { Upload, Archive } from "lucide-react"
@@ -11,6 +13,11 @@ interface MainScreenProps {
   onGoToStorage: () => void
   beverage: string
   onBeverageChange: (value: string) => void
+  onManual: () => void
+  onSample: () => void
+  /** 사진을 고르려는 순간 모델을 미리 받기 시작한다 */
+  onReady: () => void
+  message: string | null
 }
 
 export default function MainScreen({
@@ -18,9 +25,14 @@ export default function MainScreen({
   onGoToStorage,
   beverage,
   onBeverageChange,
+  onManual,
+  onSample,
+  onReady,
+  message,
 }: MainScreenProps) {
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0]
+    e.target.value = "" // 같은 사진을 다시 골라도 동작하게 한다
     if (file) {
       onPhotoUpload(file)
     }
@@ -30,19 +42,7 @@ export default function MainScreen({
     <div className="min-h-screen flex flex-col items-center justify-center p-6 relative overflow-hidden">
 
       {/* Sprinkles decoration */}
-      <div className="absolute inset-0 pointer-events-none">
-        {[...Array(30)].map((_, i) => (
-          <div
-            key={i}
-            className="absolute w-2 h-2 rounded-full opacity-40"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              backgroundColor: ["#FFB6D9", "#E5D4FF", "#FFE5D4", "#D4F0FF", "#FFD4E5"][Math.floor(Math.random() * 5)],
-            }}
-          />
-        ))}
-      </div>
+      <Sprinkles count={30} className="opacity-40" />
 
       <div className="relative z-10 flex flex-col items-center gap-8 max-w-md w-full">
 
@@ -62,7 +62,7 @@ export default function MainScreen({
 
           {/* 🐙 문어 이미지 */}
           <Image
-            src="/octopus_makalong.webp"
+            src={asset("/octopus_makalong.webp")}
             alt="문어 디저트"
             width={180}
             height={180}
@@ -80,6 +80,7 @@ export default function MainScreen({
             type="text"
             placeholder="예: 아메리카노, 카페라떼..."
             value={beverage}
+            maxLength={40}
             onChange={(e) => onBeverageChange(e.target.value)}
             className="h-12 text-base rounded-[2rem] border-2 text-center"
           />
@@ -87,7 +88,12 @@ export default function MainScreen({
 
         {/* Buttons */}
         <div className="flex flex-col gap-4 w-full">
-          <label htmlFor="photo-upload" className="cursor-pointer">
+          {message && (
+            <p role="alert" className="text-sm text-center text-destructive text-balance">
+              {message}
+            </p>
+          )}
+          <label htmlFor="photo-upload" className="relative cursor-pointer rounded-[2rem] focus-within:ring-[3px] focus-within:ring-ring/50" onPointerEnter={onReady}>
             <Button
               asChild
               size="lg"
@@ -98,7 +104,7 @@ export default function MainScreen({
                 사진 불러오기
               </div>
             </Button>
-            <input id="photo-upload" type="file" accept="image/*" className="hidden" onChange={handleFileChange} />
+            <input id="photo-upload" type="file" accept="image/*" className="sr-only" onClick={onReady} onChange={handleFileChange} />
           </label>
 
           <Button
@@ -110,6 +116,15 @@ export default function MainScreen({
             <Archive className="mr-2 h-5 w-5" />
             저장소
           </Button>
+
+          <div className="flex justify-center gap-1 text-muted-foreground">
+            <Button variant="ghost" size="sm" className="rounded-full" onClick={onManual}>
+              메뉴 직접 입력
+            </Button>
+            <Button variant="ghost" size="sm" className="rounded-full" onClick={onSample}>
+              샘플로 체험
+            </Button>
+          </div>
         </div>
 
         <p className="text-sm text-muted-foreground mt-4">@낙지탕탕e</p>
